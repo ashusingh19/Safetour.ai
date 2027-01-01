@@ -7,7 +7,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 // Physical device ke liye laptop ip dono same wifi se connect ho
 // http://YOUR_PC_LAN_IP:5000/api
 
-export const BASE_URL = "http://10.197.5.31:5000/api";
+export const BASE_URL = "http://:5000/api";
 
 const client = axios.create({
   baseURL: BASE_URL,
